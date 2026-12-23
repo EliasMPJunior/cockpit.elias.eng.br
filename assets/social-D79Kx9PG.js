@@ -1,1 +1,0 @@
-export{t as default}from"./social-BFMnSZN7.js";

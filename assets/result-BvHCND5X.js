@@ -1,1 +1,0 @@
-export{t as default,n as resultTitle}from"./result-Ex7t5dg2.js";
